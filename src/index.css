@@ -1013,6 +1013,37 @@ a {
   border-radius: 999px;
 }
 
+.detail-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+  margin: 0;
+}
+
+.detail-card {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  padding: 1rem 1.25rem;
+  background: var(--bg-card);
+  border: 1px solid var(--rule-hairline);
+  border-radius: var(--radius-md);
+}
+
+.detail-label {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--ink-muted);
+}
+
+.detail-value {
+  margin: 0;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
 /* Footer */
 .site-footer {
   padding-block: 2.5rem 3.5rem;
@@ -1136,7 +1167,8 @@ dialog.project-dialog::backdrop {
     width: 100%;
   }
 
-  .lang-row {
+  .lang-row,
+  .detail-row {
     grid-template-columns: 1fr;
   }
 

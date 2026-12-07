@@ -393,6 +393,30 @@ export function App() {
             </div>
           </div>
         </section>
+
+        {/* 07 / Additional Information */}
+        <section id="additional" className="cv-section" aria-labelledby="additional-heading">
+          <div className="site-container section-layout">
+            <div className="section-rail">
+              <span className="section-num">07 / LOGISTICS</span>
+              <h2 id="additional-heading" className="section-heading">
+                Additional Details
+              </h2>
+              <p className="section-note">
+                Mobility and travel readiness for on-site collaboration.
+              </p>
+            </div>
+
+            <dl className="detail-row">
+              {PROFILE.additionalInfo.map((item) => (
+                <div key={item.label} className="detail-card">
+                  <dt className="detail-label">{item.label}</dt>
+                  <dd className="detail-value">{item.value}</dd>
+                </div>
+              ))}
+            </dl>
+          </div>
+        </section>
       </main>
 
       <footer className="site-footer">

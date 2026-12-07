@@ -67,6 +67,13 @@ export const PROFILE = {
     { name: 'Albanian', level: 'Advanced' },
     { name: 'English', level: 'Advanced' },
   ],
+  additionalInfo: [
+    { label: 'Driving License', value: 'Category B' },
+    {
+      label: 'Availability',
+      value: 'Available for business travel (if applicable)',
+    },
+  ],
 };
 
 export const EXPERIENCES: ExperienceItem[] = [
