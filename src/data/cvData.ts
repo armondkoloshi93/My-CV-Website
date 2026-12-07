@@ -62,7 +62,7 @@ export const PROFILE = {
   location: 'Lanabregas, Tirana, Albania',
   coordinates: '',
   summary:
-    'Software Developer with hands-on experience in website development, e-commerce configuration, software testing, IT support, and Oracle Responsys email campaign development. Familiar with frontend and backend web technologies, database management, Odoo, SQL, and responsive interface development. Currently pursuing a Master’s degree in Computer Engineering with a Cybersecurity profile.',
+    'Software Developer with practical experience in website and e-commerce development, frontend and backend implementation, software testing, IT infrastructure support, and Oracle Responsys campaign development. Experienced with responsive web interfaces, Odoo configuration, databases, SQL, and quality assurance. Currently pursuing a Master’s degree in Computer Engineering with a Cybersecurity profile.',
   languages: [
     { name: 'Albanian', level: 'Advanced' },
     { name: 'English', level: 'Advanced' },
@@ -71,72 +71,75 @@ export const PROFILE = {
 
 export const EXPERIENCES: ExperienceItem[] = [
   {
-    id: 'vectura-mid',
-    role: 'Frontend Developer – Oracle Responsys',
-    company: 'Vectura Solutions',
-    period: '09/2026 – 12/2026',
-    category: 'frontend',
-    highlights: [
-      'Create, develop, test, and deploy email marketing campaigns using Oracle Responsys.',
-      'Build responsive HTML/CSS email templates and personalized dynamic content using RPL.',
-      'Write SQL queries, manage customer data, and create targeted audience segments.',
-      'Build automated customer journeys, run A/B tests, and analyze campaign performance.',
-    ],
-    tags: ['Oracle Responsys', 'HTML/CSS', 'RPL', 'SQL', 'A/B Testing'],
-  },
-  {
-    id: 'vectura-junior',
-    role: 'Frontend Developer – Oracle Responsys',
-    company: 'Vectura Solutions',
-    period: '06/2026 – 08/2026',
-    category: 'frontend',
-    highlights: [
-      'Develop responsive email templates using HTML and CSS fundamentals.',
-      'Work with CRM concepts, marketing automation workflows, and campaign processes.',
-      'Apply foundational SQL and data-management knowledge to customer data organization.',
-      'Support email marketing personalization, audience targeting, and customer engagement.',
-    ],
-    tags: ['HTML/CSS', 'CRM Workflows', 'SQL', 'Personalization'],
-  },
-  {
-    id: 'datech-dev',
-    role: 'Website Developer & E-Commerce Configurator',
-    company: 'Datech Sh.P.K',
-    period: '09/2025 – 05/2026',
-    category: 'ecommerce',
-    highlights: [
-      'Developed and maintained e-commerce websites and web solutions.',
-      'Configured frontend and backend functionality for online platforms.',
-      'Managed and customized Odoo databases and business modules.',
-      'Worked to improve website performance, usability, and system integrations.',
-    ],
-    tags: ['Odoo', 'E-Commerce', 'Frontend/Backend', 'System Integrations'],
-  },
-  {
-    id: 'datech-intern',
-    role: 'IT Intern',
-    company: 'Datech Sh.P.K',
-    period: '06/2025 – 08/2025',
-    category: 'ecommerce',
-    highlights: [
-      'Assisted with website development, system configuration, and frontend/backend implementation.',
-      'Supported Odoo database management, customization, troubleshooting, and technical support.',
-    ],
-    tags: ['Odoo', 'Web Development', 'Troubleshooting'],
-  },
-  {
     id: 'test-io',
     role: 'Website & Software Tester',
     company: 'Test IO',
-    period: '04/2025 – Present',
+    period: '04/2025 – 12/2026',
     location: 'Tirana',
     category: 'qa',
     highlights: [
-      'Perform manual and exploratory testing across web and mobile applications.',
-      'Identify, document, and report bugs using issue-tracking tools.',
-      'Check usability, edge cases, and functional behavior while managing test cycles and deadlines.',
+      'Software Testing – Gained hands-on experience in manual and exploratory testing across web and mobile applications.',
+      'Bug Reporting – Learned to identify, document, and report software bugs clearly and effectively using issue-tracking tools.',
+      'Attention to Detail – Developed a keen eye for finding usability issues, edge cases, and functional errors in applications.',
+      'Time Management – Improved the ability to manage multiple test cycles and meet strict deadlines independently.',
+      'Quality Assurance Mindset – Developed a strong understanding of what makes a product reliable, user-friendly, and production-ready.',
     ],
-    tags: ['Manual QA', 'Exploratory Testing', 'Mobile & Web', 'Bug Reporting'],
+    tags: [
+      'Manual Testing',
+      'Exploratory Testing',
+      'Web & Mobile',
+      'Bug Reporting',
+      'Usability Testing',
+    ],
+  },
+  {
+    id: 'vectura-responsys',
+    role: 'Frontend Developer (Oracle Responsys)',
+    company: 'Vectura Solutions',
+    period: '06/2026 – 12/2026',
+    category: 'frontend',
+    highlights: [
+      'Email Marketing & Campaign Management: Experience developing, testing, and deploying email marketing campaigns using Oracle Responsys.',
+      'HTML/CSS & Responsive Email Development: Ability to create and customize responsive email templates using HTML and CSS.',
+      'Dynamic Content & Personalization: Experience implementing personalized email content using Responsys Personalization Language (RPL).',
+      'SQL & Audience Segmentation: Ability to write SQL queries, manage customer databases, and create targeted audience segments.',
+      'Marketing Automation: Knowledge of building automated customer journeys and managing campaign workflows.',
+      'Campaign Optimization & A/B Testing: Experience conducting A/B tests, monitoring campaign performance, and analyzing engagement metrics.',
+      'CRM & Customer Data Management: Understanding of CRM systems, customer data organization, and data-driven marketing strategies.',
+    ],
+    tags: [
+      'Oracle Responsys',
+      'HTML/CSS',
+      'RPL',
+      'SQL',
+      'Marketing Automation',
+      'A/B Testing',
+      'CRM',
+    ],
+  },
+  {
+    id: 'datech-ecommerce',
+    role: 'Website Developer & E-Commerce Configurator',
+    company: 'Datech Sh.P.K',
+    period: '06/2025 – 05/2026',
+    category: 'ecommerce',
+    highlights: [
+      'Developed and maintained e-commerce websites and web solutions.',
+      'Configured frontend and backend functionalities for online platforms.',
+      'Managed and customized Odoo databases and business modules.',
+      'Worked to optimize website performance, usability, and system integrations.',
+      'Collaborated with teams to deliver efficient digital solutions.',
+      'Assisted in website development and system configuration tasks.',
+      'Supported frontend and backend implementation for web projects.',
+      'Participated in troubleshooting and technical support activities.',
+    ],
+    tags: [
+      'Odoo',
+      'E-Commerce',
+      'Frontend/Backend',
+      'System Integrations',
+      'Troubleshooting',
+    ],
   },
   {
     id: 'fshf-it',
@@ -146,24 +149,26 @@ export const EXPERIENCES: ExperienceItem[] = [
     location: 'Tirana',
     category: 'it',
     highlights: [
-      'Supported critical IT infrastructure during tournaments and major events.',
-      'Worked with network security, data management, and live system monitoring.',
-      'Resolved technical issues and collaborated with departments to maintain smooth operations.',
+      'Working as an IT Specialist at the football federation taught me how to manage and maintain critical IT infrastructure in high-pressure environments, especially during major tournaments and events.',
+      'Gained hands-on experience with network security, data management, and live system monitoring to ensure uninterrupted operations.',
+      'Collaborating with various departments helped develop strong communication skills and a deeper understanding of how technology supports sports administration.',
+      'This role also enhanced problem-solving abilities through quickly addressing technical issues to keep operations running smoothly.',
     ],
-    tags: ['IT Infrastructure', 'Network Security', 'Live Monitoring'],
+    tags: ['IT Infrastructure', 'Network Security', 'Data Management', 'Live Monitoring'],
   },
 ];
 
 export const EDUCATION: EducationItem[] = [
   {
     id: 'uet-msc',
-    degree: 'Master’s Degree – Computer Engineering (Cybersecurity Profile)',
+    degree: 'Master’s Degree in Computer Engineering (Cybersecurity Profile)',
     institution: 'European University of Tirana',
     period: '10/2025 – Present',
     status: 'In Progress',
     highlights: [
-      'Studies include network security, ethical hacking, vulnerability assessment, cyber risk management, and data protection.',
-      'Additional areas: secure software development, digital forensics, incident response, cryptography, and cyber-threat monitoring.',
+      'Advanced studies in cybersecurity, computer engineering, network security, and protection of information systems.',
+      'Ethical hacking, vulnerability assessment, cyber risk management, and data protection.',
+      'Secure software development, system architecture, digital forensics, incident response, cryptography, and cyber-threat monitoring.',
     ],
   },
   {
@@ -173,7 +178,8 @@ export const EDUCATION: EducationItem[] = [
     period: '10/2022 – 07/2025',
     status: 'Completed',
     highlights: [
-      'Coursework covered software development, databases, computer networks, information-system security, and graphical user-interface design.',
+      'Built and maintained computer networks, organized computer infrastructure efficiently, and managed security in information systems.',
+      'Developed and maintained databases, built software across programming languages, and designed graphical user interfaces.',
     ],
   },
 ];
@@ -223,7 +229,7 @@ export const PROJECTS: ProjectItem[] = [
 
 export const SKILL_GROUPS: SkillGroup[] = [
   {
-    category: 'Frontend & Email Engineering',
+    category: 'Frontend Development',
     items: [
       'HTML',
       'CSS',
@@ -245,7 +251,9 @@ export const SKILL_GROUPS: SkillGroup[] = [
       'C#',
       'C++',
       'REST API',
-      'Admin Auth & Dashboards',
+      'Admin Authentication & Dashboards',
+      'Postman',
+      'Visual Studio Code',
     ],
   },
   {
@@ -255,6 +263,7 @@ export const SKILL_GROUPS: SkillGroup[] = [
       'PostgreSQL',
       'MongoDB',
       'Database Management',
+      'Database Design',
       'Audience Segmentation Queries',
       'Dynamic Content & Media Storage',
     ],
@@ -278,7 +287,8 @@ export const SKILL_GROUPS: SkillGroup[] = [
       'Exploratory Testing',
       'Web & Mobile Testing',
       'Bug Reporting & Issue Tracking',
-      'Usability & Edge-Case Testing',
+      'Usability Testing',
+      'Edge-Case Testing',
       'Test Cycle Management',
     ],
   },
@@ -290,10 +300,11 @@ export const SKILL_GROUPS: SkillGroup[] = [
       'Live System Monitoring',
       'Vulnerability Assessment',
       'Ethical Hacking',
-      'Incident Response & Forensics',
+      'Incident Response & Digital Forensics',
       'Cryptography',
       'Secure Software Development',
-      'Microsoft Office & Gmail',
+      'Microsoft Office',
+      'Gmail',
     ],
   },
 ];
@@ -307,7 +318,7 @@ export const ROOM_STATIONS: RoomStation[] = [
     description:
       'Primary ultrawide display running React component code alongside a vertical portrait display configured for responsive HTML/CSS email templates, RPL personalization, and SQL audience queries.',
     bullets: [
-      'Vectura Solutions: Oracle Responsys campaigns, RPL dynamic content, SQL segmentation & A/B testing.',
+      'Vectura Solutions (06/2026 – 12/2026): Oracle Responsys campaigns, RPL dynamic content, SQL segmentation & A/B testing.',
       'Metapool Group & Oakfield London: Responsive React interfaces and database-driven web builds.',
     ],
     linkedSectionId: 'projects',
@@ -323,7 +334,7 @@ export const ROOM_STATIONS: RoomStation[] = [
     description:
       'Dedicated tablet and smartphone test stand used for manual and exploratory testing across web and mobile builds, validating edge cases, responsiveness, and bug reproduction steps.',
     bullets: [
-      'Test IO (04/2025 – Present): Exploratory and functional testing across web and mobile applications.',
+      'Test IO (04/2025 – 12/2026): Exploratory and functional testing across web and mobile applications.',
       'Clear issue documentation, usability verification, and structured test-cycle execution.',
     ],
     linkedSectionId: 'experience',
@@ -355,7 +366,7 @@ export const ROOM_STATIONS: RoomStation[] = [
     description:
       'Tactile custom keyboard and workbench where frontend UI meets backend APIs, Odoo business module customization, and relational/document database schemas.',
     bullets: [
-      'Datech Sh.P.K: E-commerce configuration, Odoo database customization, and web integrations.',
+      'Datech Sh.P.K (06/2025 – 05/2026): E-commerce configuration, Odoo database customization, and web integrations.',
       'Full-stack toolbelt spanning React, Node.js/Express, Python, C#, C++, Java, MongoDB & PostgreSQL.',
     ],
     linkedSectionId: 'skills',

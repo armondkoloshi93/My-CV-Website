@@ -90,7 +90,7 @@ export function App() {
               <span>{PROFILE.coordinates}</span>
               <span className="status-pill">
                 <span className="status-dot" aria-hidden="true" />
-                MSc Cybersecurity • Active QA &amp; Frontend
+                MSc Cybersecurity • Software Developer
               </span>
             </div>
 
