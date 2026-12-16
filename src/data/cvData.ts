@@ -101,9 +101,10 @@ export const EXPERIENCES: ExperienceItem[] = [
   },
   {
     id: 'vectura-responsys',
-    role: 'Frontend Developer (Oracle Responsys)',
+    role: 'CRM & Marketing Automation Specialist',
     company: 'Vectura Solutions',
-    period: '06/2026 – 12/2026',
+    period: '01/06/2026 – 01/01/2027',
+    location: 'Tirana, Albania',
     category: 'frontend',
     highlights: [
       'Email Marketing & Campaign Management: Experience developing, testing, and deploying email marketing campaigns using Oracle Responsys.',
@@ -325,7 +326,7 @@ export const ROOM_STATIONS: RoomStation[] = [
     description:
       'Primary ultrawide display running React component code alongside a vertical portrait display configured for responsive HTML/CSS email templates, RPL personalization, and SQL audience queries.',
     bullets: [
-      'Vectura Solutions (06/2026 – 12/2026): Oracle Responsys campaigns, RPL dynamic content, SQL segmentation & A/B testing.',
+      'Vectura Solutions (01/06/2026 – 01/01/2027): CRM & Marketing Automation Specialist — Oracle Responsys campaigns, RPL dynamic content, SQL segmentation & A/B testing.',
       'Metapool Group & Oakfield London: Responsive React interfaces and database-driven web builds.',
     ],
     linkedSectionId: 'projects',
