@@ -2,6 +2,7 @@ import { useState } from 'react';
 import { ArrowUpRight, Box, Mail, Printer } from 'lucide-react';
 import { DevelopingRoom3D } from './components/DevelopingRoom3D';
 import { ProjectDialog } from './components/ProjectDialog';
+import { ContactForm } from './components/ContactForm';
 import {
   EDUCATION,
   EXPERIENCES,
@@ -61,6 +62,9 @@ export function App() {
               <li>
                 <a href="#education">Education</a>
               </li>
+              <li>
+                <a href="#contact">Contact</a>
+              </li>
             </ul>
           </nav>
 
@@ -73,7 +77,7 @@ export function App() {
               <Printer size={14} />
               Print CV
             </button>
-            <a href={`mailto:${PROFILE.email}`} className="btn-solid">
+            <a href="#contact" className="btn-solid">
               <Mail size={14} />
               Contact
             </a>
@@ -417,6 +421,9 @@ export function App() {
             </dl>
           </div>
         </section>
+
+        {/* 08 / Contact Form */}
+        <ContactForm />
       </main>
 
       <footer className="site-footer">

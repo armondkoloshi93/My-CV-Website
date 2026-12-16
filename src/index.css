@@ -1044,6 +1044,168 @@ a {
   color: var(--ink-primary);
 }
 
+/* Contact Form */
+.inline-link {
+  color: var(--accent-signal);
+  font-weight: 500;
+  text-decoration: underline;
+  text-decoration-color: var(--rule-hairline);
+}
+
+.inline-link:hover {
+  text-decoration-color: var(--accent-signal);
+}
+
+.contact-form-card {
+  background: var(--bg-card);
+  border: 1px solid var(--rule-hairline);
+  border-radius: var(--radius-md);
+  padding: clamp(1.35rem, 3vw, 2rem);
+}
+
+.form-required-note {
+  margin: 0 0 1.25rem;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  color: var(--ink-muted);
+}
+
+.form-required-note span,
+.form-label span {
+  color: var(--accent-signal);
+}
+
+.contact-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 0.35rem;
+  margin-block-end: 1.35rem;
+}
+
+.form-label {
+  display: inline-block;
+  align-self: flex-start;
+  padding: 6px 0;
+  margin: -6px 0;
+  font-size: 0.9375rem;
+  font-weight: 600;
+  color: var(--ink-primary);
+}
+
+.form-hint {
+  display: block;
+  font-size: 0.85rem;
+  color: var(--ink-muted);
+  line-height: 1.45;
+}
+
+.form-control {
+  width: 100%;
+  font: inherit;
+  font-size: max(1rem, 1em);
+  line-height: 1.5;
+  min-height: 48px;
+  padding: 0.7rem 0.9rem;
+  background: var(--bg-paper);
+  color: var(--ink-primary);
+  border: 1px solid #9d9689;
+  border-radius: var(--radius-sm);
+  transition: border-color 0.16s ease, background-color 0.16s ease;
+}
+
+.form-control:hover {
+  border-color: var(--ink-primary);
+}
+
+.form-control:focus-visible {
+  outline: 2.5px solid var(--accent-signal);
+  outline-offset: 2px;
+  border-color: var(--ink-primary);
+  background: #ffffff;
+}
+
+.form-control:user-valid:not(.is-invalid) {
+  border-color: var(--accent-moss);
+}
+
+.form-control:is(:user-invalid, .is-invalid) {
+  border-color: #b42318;
+  background-color: #fdf2f0;
+}
+
+.form-textarea {
+  field-sizing: content;
+  width: 100%;
+  height: auto;
+  min-block-size: 5lh;
+  max-block-size: 14lh;
+  resize: vertical;
+}
+
+.form-error {
+  margin: 0.15rem 0 0;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #b42318;
+}
+
+.form-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  margin-top: 0.25rem;
+}
+
+.form-submit-btn,
+.form-reset-btn {
+  min-height: 48px;
+  padding: 0.65rem 1.25rem;
+  font-size: 0.9375rem;
+}
+
+@media (pointer: coarse) {
+  .form-control,
+  .form-submit-btn,
+  .form-reset-btn {
+    min-height: 52px;
+  }
+}
+
+.form-status-banner {
+  margin-top: 1.5rem;
+  padding: 1.15rem 1.25rem;
+  background: var(--accent-moss-soft);
+  border: 1px solid var(--accent-moss);
+  border-radius: var(--radius-md);
+  color: var(--ink-primary);
+}
+
+.form-status-header {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: var(--accent-moss);
+  margin-bottom: 0.45rem;
+}
+
+.form-status-text {
+  margin: 0 0 0.95rem;
+  font-size: 0.9375rem;
+  color: var(--ink-secondary);
+}
+
+.form-status-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+}
+
 /* Footer */
 .site-footer {
   padding-block: 2.5rem 3.5rem;
@@ -1182,6 +1344,7 @@ dialog.project-dialog::backdrop {
 @media print {
   .topbar,
   .room-section,
+  .contact-section,
   .hero-cta-row,
   .filter-bar,
   .project-actions,
