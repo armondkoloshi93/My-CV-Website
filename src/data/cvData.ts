@@ -78,28 +78,6 @@ export const PROFILE = {
 
 export const EXPERIENCES: ExperienceItem[] = [
   {
-    id: 'test-io',
-    role: 'Website & Software Tester',
-    company: 'Test IO',
-    period: '04/2025 – 12/2026',
-    location: 'Tirana',
-    category: 'qa',
-    highlights: [
-      'Software Testing – Gained hands-on experience in manual and exploratory testing across web and mobile applications.',
-      'Bug Reporting – Learned to identify, document, and report software bugs clearly and effectively using issue-tracking tools.',
-      'Attention to Detail – Developed a keen eye for finding usability issues, edge cases, and functional errors in applications.',
-      'Time Management – Improved the ability to manage multiple test cycles and meet strict deadlines independently.',
-      'Quality Assurance Mindset – Developed a strong understanding of what makes a product reliable, user-friendly, and production-ready.',
-    ],
-    tags: [
-      'Manual Testing',
-      'Exploratory Testing',
-      'Web & Mobile',
-      'Bug Reporting',
-      'Usability Testing',
-    ],
-  },
-  {
     id: 'vectura-responsys',
     role: 'CRM & Marketing Automation Specialist',
     company: 'Vectura Solutions',
@@ -123,6 +101,28 @@ export const EXPERIENCES: ExperienceItem[] = [
       'Marketing Automation',
       'A/B Testing',
       'CRM',
+    ],
+  },
+  {
+    id: 'test-io',
+    role: 'Website & Software Tester',
+    company: 'Test IO',
+    period: '04/2025 – 12/2026',
+    location: 'Tirana',
+    category: 'qa',
+    highlights: [
+      'Software Testing – Gained hands-on experience in manual and exploratory testing across web and mobile applications.',
+      'Bug Reporting – Learned to identify, document, and report software bugs clearly and effectively using issue-tracking tools.',
+      'Attention to Detail – Developed a keen eye for finding usability issues, edge cases, and functional errors in applications.',
+      'Time Management – Improved the ability to manage multiple test cycles and meet strict deadlines independently.',
+      'Quality Assurance Mindset – Developed a strong understanding of what makes a product reliable, user-friendly, and production-ready.',
+    ],
+    tags: [
+      'Manual Testing',
+      'Exploratory Testing',
+      'Web & Mobile',
+      'Bug Reporting',
+      'Usability Testing',
     ],
   },
   {
